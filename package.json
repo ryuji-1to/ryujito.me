@@ -16,7 +16,7 @@
     "lint:markup": "markuplint \"./src/**/*.{jsx,tsx}\""
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.4.7",
+    "@astrojs/markdown-satteri": "0.5.1",
     "@astrojs/node": "^11.1.11",
     "@astrojs/react": "^7.1.4",
     "@astrojs/vercel": "^11.0.20",
